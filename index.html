@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Chat</title>
+</head>
+<body>
+
+<h2>Simple Chat</h2>
+
+<div id="chatBox" style="border:1px solid black; height:200px; overflow:auto; padding:5px;"></div>
+
+<input type="text" id="messageInput" placeholder="Type message">
+<button onclick="sendMessage()">Send</button>
+
+<script>
+function sendMessage() {
+    var message = document.getElementById("messageInput").value;
+
+    if (message == "") return;
+
+    var chatBox = document.getElementById("chatBox");
+
+    chatBox.innerHTML += "<p>" + message + "</p>";
+
+    document.getElementById("messageInput").value = "";
+}
+</script>
+
+</body>
+</html>
